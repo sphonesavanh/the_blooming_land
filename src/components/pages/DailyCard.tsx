@@ -13,7 +13,7 @@ const DailyCard: React.FC = () => {
                 <h2 className="font-serif text-2xl font-bold text-[#493a2f]">
                   {data.title}
                 </h2>
-                <p className="text-[#493a2f]">{data.content}</p>
+                {/* <p className="text-[#493a2f]">{data.content}</p> */}
               </div>
             </div>
           </Link>
