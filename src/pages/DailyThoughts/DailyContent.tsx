@@ -34,7 +34,7 @@ const DailyContent: React.FC = () => {
         <img
           src={content.img}
           alt={content.title}
-          className="w-400 h-90 mb-4"
+          className="w-100 h-100 mb-4 justify-self-center"
         />
         <p className="text-2xl font-bold text-[#493a2f]">{content.title}</p>
         <p className="mt-4 text-lg text-[#493a2f]">{content.content}</p>
