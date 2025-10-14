@@ -5,7 +5,7 @@ import HomePic from "/images/home.jpg";
 
 const Home: React.FC = () => {
   return (
-    <div className="min-h-screen bg-[url('/images/background.png')] bg-cover bg-center">
+    <div className="min-h-screen bg-[url('/images/background.png')] bg-center">
       {/* Navbar */}
       <header className="bg-[#493a2f]">
         <img
@@ -19,7 +19,7 @@ const Home: React.FC = () => {
 
       <div className="bg-[#f5f1e8]">
         <div className="relative w-full">
-          <div className="relative rounded-t-3xl overflow-hidden h-[calc(100vh-17.5rem)] w-full bg-cover bg-center">
+          <div className="relative rounded-t-3xl overflow-hidden h-[calc(100vh-17.5rem)] w-full  bg-center">
             <img
               src={HomePic}
               alt="Blooming Land Logo"

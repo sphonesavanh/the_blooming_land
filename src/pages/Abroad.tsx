@@ -6,7 +6,7 @@ import Flag from "../components/pages/HomeAway/flag";
 
 const Abroad: React.FC = () => {
   return (
-    <div className="min-h-screen bg-[url('/images/background.png')] bg-cover bg-center flex flex-row pt-20">
+    <div className="min-h-screen bg-[url('/images/background.png')] bg-center flex flex-row pt-20">
       <header>
         <img
           src={Logo} // Replace with your logo or use text

@@ -13,7 +13,7 @@ const ContentExpanded: React.FC = () => {
       <Link to="/content">
         <ArrowBackIcon />
       </Link>
-      <div className="min-h-screen bg-[url('/images/background.png')] bg-cover bg-center flex flex-row pt-20 gap-16">
+      <div className="min-h-screen bg-[url('/images/background.png')] bg-center flex flex-row pt-20 gap-16">
         {/* Left Section */}
         <div className="flex flex-col items-center">
           <img

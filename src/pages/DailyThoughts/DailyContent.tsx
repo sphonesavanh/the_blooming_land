@@ -12,7 +12,7 @@ const DailyContent: React.FC = () => {
     return <div>Content not found</div>;
   }
   return (
-    <div className="min-h-screen bg-[url('/images/background.png')] bg-cover bg-center">
+    <div className="min-h-screen bg-[url('/images/background.png')] bg-center">
       <div className="flex flex-row justify-between items-center">
         <Link
           to="/content/daily-thoughts"
@@ -30,14 +30,27 @@ const DailyContent: React.FC = () => {
 
       <div className="border-4 border-[#493a2f]"></div>
 
-      <div className="p-4 m-4 font-serif">
+      <div className="p-4 mt-4 ml-4 mr-4 font-serif">
         <img
           src={content.img}
           alt={content.title}
           className="w-100 h-100 mb-4 justify-self-center"
         />
-        <p className="text-2xl font-bold text-[#493a2f]">{content.title}</p>
-        <p className="mt-4 text-lg text-[#493a2f]">{content.content}</p>
+        <p className="justify-self-center text-2xl font-bold text-[#493a2f]">
+          {content.title}
+        </p>
+        <p className="font-primary mt-4 p-10 text-lg text-[#493a2f] whitespace-pre-line">
+          {content.content}
+        </p>
+        <hr className="justify-self-center w-300 border-2"/>
+        <p className="font-primary mt-4 p-10 text-lg text-[#493a2f] whitespace-pre-line">
+          {content.contentEng}
+        </p>
+        <img
+          src={content.img2}
+          alt=""
+          className="w-200 h-200 justify-self-center"
+        />
       </div>
     </div>
   );

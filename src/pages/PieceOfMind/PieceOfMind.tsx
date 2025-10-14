@@ -6,7 +6,7 @@ import PieceNote from "../../components/pages/PieceMindNote";
 
 const DailyThought: React.FC = () => {
   return (
-    <div className="min-h-screen flex flex-col bg-[url('/images/background.png')] bg-cover bg-center">
+    <div className="min-h-screen flex flex-col bg-[url('/images/background.png')] bg-center">
       <div className="flex flex-row justify-between items-center">
         <Link
           to="/content"

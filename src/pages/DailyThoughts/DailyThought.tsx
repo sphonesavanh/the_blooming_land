@@ -6,7 +6,7 @@ import DailyNote from "../../components/pages/DailyNote";
 
 const DailyThought: React.FC = () => {
   return (
-    <div className="min-h-screen flex flex-col bg-[url('/images/background.png')] bg-cover bg-center">
+    <div className="min-h-screen flex flex-col bg-[url('/images/background.png')] bg-center">
       {/* Header */}
       <div className="flex flex-row justify-between items-center">
         <Link

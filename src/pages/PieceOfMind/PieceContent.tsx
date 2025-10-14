@@ -12,7 +12,7 @@ const PieceContent: React.FC = () => {
     return <div>Content not found</div>;
   }
   return (
-    <div className="min-h-screen bg-[url('/images/background.png')] bg-cover bg-center">
+    <div className="min-h-screen bg-[url('/images/background.png')] bg-center">
       <div className="flex flex-row justify-between items-center">
         <Link
           to="/content/piece-of-mind"

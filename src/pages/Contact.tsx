@@ -6,7 +6,7 @@ import InstagramIcon from "@mui/icons-material/Instagram";
 
 const Contact: React.FC = () => {
   return (
-    <div className="flex flex-col min-h-screen bg-[url('/images/background.png')] bg-cover bg-center px-8 py-6">
+    <div className="flex flex-col min-h-screen bg-[url('/images/background.png')] bg-center px-8 py-6">
       {/* Back Button */}
       <Link
         to="/content"

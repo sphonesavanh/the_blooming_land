@@ -23,6 +23,7 @@ export default function Content() {
       text: "text-blue-800",
       deco: <DecorativeElement.Circle />,
       desc: "Fact",
+      disabled: true,
     },
     {
       title: "Life Abroad - home away from home",
@@ -31,6 +32,7 @@ export default function Content() {
       text: "text-white",
       deco: <DecorativeElement.Leaves />,
       desc: "Life Abroad",
+      disabled: true,
     },
     {
       title: "Book's club",
@@ -39,6 +41,7 @@ export default function Content() {
       text: "text-orange-600",
       deco: <DecorativeElement.Rainbow />,
       desc: "Books",
+      disabled: true,
     },
     {
       title: "Multi(passions)",
@@ -80,7 +83,7 @@ export default function Content() {
   ];
 
   return (
-    <div className="min-h-screen bg-[url('/images/background.png')] bg-cover bg-center flex flex-row pt-20 gap-16">
+    <div className="min-h-screen bg-[url('/images/background.png')] bg-center flex flex-row pt-20 gap-16">
       {/* Left Section */}
       <div className="flex flex-col items-center">
         {/* Logo */}

@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 const About: React.FC = () => {
   return (
-    <div className="font-serif p-8 min-h-screen max-w-full bg-[url('/images/background.png')] bg-cover bg-center">
+    <div className="font-serif p-8 min-h-screen max-w-full bg-[url('/images/background.png')] bg-center">
       <h1 className="font-bold text-5xl pb-3">THE BLOOMING LAND,</h1>
       <div className="text-lg">
         <h2 className="mt-3">
